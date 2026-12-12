@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الحلقات - بودكاست صوت المعرفة</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="main-header">
+    <h1 class="logo">صوت المعرفة</h1>
+    <button id="menu-btn" type="button">☰</button>
+    <nav id="main-nav">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="episodes.html">الحلقات</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="episodes-page">
+      <h2>جميع حلقات البودكاست</h2>
+
+      <!-- أزرار الفلترة للجافاسكريبت -->
+      <div class="filter-buttons">
+        <button type="button" class="filter-btn active" data-category="all">الكل</button>
+        <button type="button" class="filter-btn" data-category="tech">تقنية</button>
+        <button type="button" class="filter-btn" data-category="study">دراسة وتطوير</button>
+      </div>
+
+      <!-- شبكة الحلقات -->
+      <div class="episodes-grid">
+        <article class="card" data-category="tech">
+          <img src="images/ep1.jpg" alt="الحلقة الأولى">
+          <h3>الحلقة 1: بداية رحلة البرمجة</h3>
+          <p>تصنيف: تقنية - خطوات تعلم تطوير الويب للمبتدئين.</p>
+          <audio controls src=""></audio>
+        </article>
+
+        <article class="card" data-category="study">
+          <img src="images/ep2.jpg" alt="الحلقة الثانية">
+          <h3>الحلقة 2: تنظيم الوقت للدراسة</h3>
+          <p>تصنيف: دراسة وتطوير - نصائح لطلاب الجامعات.</p>
+          <audio controls src=""></audio>
+        </article>
+
+        <article class="card" data-category="tech">
+          <img src="images/ep3.jpg" alt="الحلقة الثالثة">
+          <h3>الحلقة 3: مستقبل الذكاء الاصطناعي</h3>
+          <p>تصنيف: تقنية - تأثير التقنية الحديثة في حياتنا.</p>
+          <audio controls src=""></audio>
+        </article>
+
+        <article class="card" data-category="study">
+          <img src="images/ep4.jpg" alt="الحلقة الرابعة">
+          <h3>الحلقة 4: مهارات العرض والمناقشة</h3>
+          <p>تصنيف: دراسة وتطوير - كيف تشرح مشروعك بثقة.</p>
+          <audio controls src=""></audio>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>جميع الحقوق محفوظة &copy; 2026 - إعداد: دعاء الدالي</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+            </html>
